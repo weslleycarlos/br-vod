@@ -1,0 +1,150 @@
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand" href="https://apachetorrent.com/" title="Página Inicial Apache Torrent">Apache Torrent</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbarSupportedContent" aria-expanded="false" aria-label="Menu Drop Down">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse mainmenu navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" title="Atualizados" href="https://apachetorrent.com/">Recentes</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Lançamentos 2026" href="https://apachetorrent.com/categoria/lancamentos/">Lançamentos 2026</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Baixar Filmes" href="https://apachetorrent.com/filmes/">Filmes</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Baixar Séries" href="https://apachetorrent.com/series/">Séries</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Baixar Dublados" href="https://apachetorrent.com/categoria/dublados/">Dublados</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Baixar Legendados" href="https://apachetorrent.com/categoria/legendados/">Legendados</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link active" title="Baixar Legendados" href="https://apachetorrent.com/categoria/bluray/">BluRay</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search" method="GET" action="https://apachetorrent.com/index.php">
+        <input class="form-control me-2" type="search" name="s" placeholder="Procurar" aria-label="Procurar">
+        <button class="btn btn-dark" type="submit">Procurar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <div class="collapse navbar-collapse mainmenu navbarSupportedContent">
+      <ul class="navbar-nav">
+        <li><a class="nav-link active" href="https://apachetorrent.com/categoria/acao/" title="Ação Download">Ação</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/animacao/" title="Animação Download">Animação</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/anime/" title="Anime Download">Anime</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/aventura/" title="Aventura Download">Aventura</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/comedia/" title="Comédia Download">Comédia</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/drama/" title="Drama Download">Drama</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/documentario/" title="Documentário Download">Documentário</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/ficcao/" title="Ficção Download">Ficção</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/romance/" title="Romance Download">Romance</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/nacional/" title="Nacional Download">Nacional</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/suspense/" title="Suspense Download">Suspense</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/terror/" title="Terror Download">Terror</a></li><li><a class="nav-link active" href="https://apachetorrent.com/categoria/4k/" title="4K Download">4K</a></li>		</ul>
+		</div>
+  </div>
+</nav>	<div class="container my-3">
+
+<div class="row justify-content-center">
+	<div class="col-12 col-lg-9 conteudo">
+	<div class="row">
+	<h1 class="my-3 h3 text-center">México 1986 Torrent Dublado / Dual Áudio  (2026) - Download</h1>
+	<p class="text-center"><strong>México 1986 Dublado / Dual Áudio Download Torrent Filme de 2026 com qualidade 1080p, WEB-DL no formato MKV.</strong></p>	<div class="col-12 col-lg-4 text-center">
+	
+	<p class="cover">
+		<img src="https://apachetorrent.com/poster/2026/06/mexico_1986_2026_filmes_4k.webp" class="img-fluid" width="290" height="430" title="México 1986 Torrent Download" alt="México 1986 Torrent Download">
+	</p>
+	</div>
+	<div class="col-12 col-lg-8">
+	
+	
+	<div class="infos">
+		
+		<p>
+		  <strong class="h4">México 1986 Download Torrent</strong><br>
+		  <strong>México 86</strong><br>		  <strong>Dublado / Dual Áudio </strong><br>		  <strong>Lançamento</strong>: 2026<br>		  <strong>Gêneros</strong>: Comédia, Documentário, Drama<br>		  <strong>Idioma</strong>: Português / Espanhol<br><strong>Duração</strong>: 95 Minutos<br><strong>Clássificação</strong>: 16 Anos<br><strong>Nota da Crítica</strong>: 6.5<br><strong>Qualidade</strong>: 1080p / WEB-DL<br><strong>Formato</strong>: MKV<br><strong>Tamanho</strong>:  2.23 GB<br>			<strong>Vídeo</strong>: 10 / <strong>Áudio</strong>: 10<br>
+			<strong>Servidores de Download</strong>: Torrent		</p>
+			
+	</div>
+	</div>
+	</div>
+	<div class="row">
+	<div class="col-12">
+	<p class="sinopse">
+	<strong>Sinopse</strong>: Quando surge uma oportunidade de última hora para sediar a Copa do Mundo de 1986, um astuto burocrata mexicano, armado apenas com coragem e audácia, usa de artimanhas na FIFA para derrotar os Estados Unidos, mas em um país de jogos de poder, toda vitória tem um preço.	</p>
+	<p class="text-center">Data de publicação: <strong>06 de Junho de 2026</strong></p>
+	<p class="text-center">Categorias: <a href="https://apachetorrent.com/categoria/2026/" title="2026 Filmes e Séries">2026</a>, <a href="https://apachetorrent.com/filmes/comedia/" title="Filmes Comédia">Comédia</a>,<a href="https://apachetorrent.com/filmes/documentario/" title="Filmes Documentário"> Documentário</a>,<a href="https://apachetorrent.com/filmes/drama/" title="Filmes Drama"> Drama</a>, <a href="https://apachetorrent.com/categoria/1080p/" title="1080p Filmes e Séries">1080p</a>, <a href="https://apachetorrent.com/categoria/web-dl/" title="WEB-DL Filmes e Séries">WEB-DL</a></p>
+	<hr>
+	<div id="lista_links">
+					
+				<div id="download" class="text-center my-4">
+				<h2 class="h5 my-3">México 1986 Torrent 1080p | MKV</h2><p class="h5 text-center text-primary" id="versao-dual-audio">VERSÃO DUAL ÁUDIO</p><p class="text-center">MÉXICO 86 DOWNLOAD TORRENT DUAL ÁUDIO MKV 1080P<br><a href="magnet:?xt=urn:btih:23044b2064dd0c9c32b6b2531ea945eca67fd4f1&amp;tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.trackerfix.com%3A83%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.trackerfix.com%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Feddie4.nl%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fzer0day.ch%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Fglotorrents.pw%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftorrent.gresille.org%3A80%2Fannounce&amp;tr=udp%3A%2F%2Fp4p.arenabg.ch%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.btzoo.eu%3A80%2Fannounce&amp;tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&amp;tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fu4.trakx.crim.ist%3A1337%2Fanunciar&amp;tr=udp%3A%2F%2Fu6.trakx.crim.ist%3A1337%2Fannounce&amp;tr=https%3A%2F%2Ftrackers.mlsub.net%3A443%2Fannounce&amp;tr=udp%3A%2F%2Fp2p.publictracker.xyz%3A6969%2Fanunciar&amp;tr=udp%3A%2F%2Fttk2.nbaonlineservice.com%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fevan.im%3A6969%2Fanunciar&amp;tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&amp;tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fanunciar&amp;tr=udp%3A%2F%2Fr.l5.ca%3A6969%2Fanunciar&amp;dn=HIDRATORRENTS.ORG...1080P.MKV.-DUBLADO-DUAL-AUDIO-.." class="text-center btn btn-success botao" rel="noopener noreferrer" title="BAIXAR MÉXICO 86 DOWNLOAD TORRENT DUAL ÁUDIO MKV 1080P">DOWNLOAD TORRENT</a></p><p class="text-center">LEGENDAS  2ª OPÇÃO<br><a href="https://yifysubtitles.ch/movie-imdb/tt37961742" class="text-center btn btn-info" target="_blank" rel="noopener noreferrer" title="BAIXAR LEGENDAS  2ª OPÇÃO">LEGENDAS</a></p>				</div>	</div>
+	<div class="text-center my-4">
+		<h3 class="h5">México 86 Dublado / Dual Áudio Download</h3>
+		<p>Para <strong>baixar México 1986 por torrent</strong> você precisa do programa <a href="https://www.qbittorrent.org/download" title="Qbit Torrent" rel="noopener" target="_blank">QBit Torrent</a>.<br>
+		</p>
+		</div>		<div class="trailer text-center my-3">
+	<p class="ratio ratio-16x9 trailer my-3">
+	  <iframe class="embed-responsive-item" loading="lazy" title="México 1986 1080p Torrent" src="https://www.youtube.com/embed/BIVgPq4-mOM"></iframe>
+	</p>
+	<p class="text-center my-2"><b>Adicione o site nos seus favoritos | Aperte Control + D</b></p>
+	<p>	
+						<strong>Resolução</strong>: 1920x1080, <strong>Codec de Vídeo</strong>: h264 / AVC					</p>
+						
+	</div>
+	
+	<h3 class="h4 text-center">Se Gostou de Baixar México 1986 Torrent Recomendamos</h3><div class="my-4 d-flex justify-content-center flex-wrap">		<div class="capaname">
+<a href="https://apachetorrent.com/euphoria-3a-temporada-baixar-torrent/" title="Euphoria - 3ª Temporada Torrent Download Dublada / Dual Áudio"><img src="https://apachetorrent.com/poster/2026/05/euphoria_3a_temporada_2026_series_4k.webp" class="img-fluid" title="Euphoria - 3ª Temporada Torrent Download Dublada / Dual Áudio" alt="Euphoria - 3ª Temporada Torrent Download Dublada / Dual Áudio" loading="lazy"></a>
+<h3 class="h6 text-center"><a href="https://apachetorrent.com/euphoria-3a-temporada-baixar-torrent/" title="Euphoria - 3ª Temporada Torrent">Euphoria - 3ª Temporada Torrent Dublada / Dual Áudio <br>(Série de 2026)</a></h3>
+</div>		<div class="capaname">
+<a href="https://apachetorrent.com/the-boys-5a-temporada-baixar-torrent/" title="The Boys - 5ª Temporada Torrent Download Dublada / Dual Áudio"><img src="https://apachetorrent.com/poster/2026/04/the_boys_5a_temporada_2026_series_4k.webp" class="img-fluid" title="The Boys - 5ª Temporada Torrent Download Dublada / Dual Áudio" alt="The Boys - 5ª Temporada Torrent Download Dublada / Dual Áudio" loading="lazy"></a>
+<h3 class="h6 text-center"><a href="https://apachetorrent.com/the-boys-5a-temporada-baixar-torrent/" title="The Boys - 5ª Temporada Torrent">The Boys - 5ª Temporada Torrent Dublada / Dual Áudio <br>(Série de 2026)</a></h3>
+</div>		<div class="capaname">
+<a href="https://apachetorrent.com/super-mario-galaxy-o-filme-baixar-torrent/" title="Super Mario Galaxy - O Filme Torrent Download Dublado / Dual Áudio"><img src="https://apachetorrent.com/poster/2026/05/super_mario_galaxy_o_filme_2026_filmes_4k.webp" class="img-fluid" title="Super Mario Galaxy - O Filme Torrent Download Dublado / Dual Áudio" alt="Super Mario Galaxy - O Filme Torrent Download Dublado / Dual Áudio" loading="lazy"></a>
+<h3 class="h6 text-center"><a href="https://apachetorrent.com/super-mario-galaxy-o-filme-baixar-torrent/" title="Super Mario Galaxy - O Filme Torrent">Super Mario Galaxy - O Filme Torrent Dublado / Dual Áudio <br>(Filme de 2026)</a></h3>
+</div>		<div class="capaname">
+<a href="https://apachetorrent.com/rick-e-morty-9a-temporada-baixar-torrent/" title="Rick e Morty - 9ª Temporada Torrent Download Dublado / Dual Áudio"><img src="https://apachetorrent.com/poster/2026/05/rick_e_morty_9a_temporada_2026_desenhos_4k.webp" class="img-fluid" title="Rick e Morty - 9ª Temporada Torrent Download Dublado / Dual Áudio" alt="Rick e Morty - 9ª Temporada Torrent Download Dublado / Dual Áudio" loading="lazy"></a>
+<h3 class="h6 text-center"><a href="https://apachetorrent.com/rick-e-morty-9a-temporada-baixar-torrent/" title="Rick e Morty - 9ª Temporada Torrent">Rick e Morty - 9ª Temporada Torrent Dublado / Dual Áudio <br>(Desenho de 2026)</a></h3>
+</div>		<div class="capaname">
+<a href="https://apachetorrent.com/stranger-things-5a-temporada-baixar-torrent/" title="Stranger Things - 5ª Temporada Torrent Download Dublada / Dual Áudio"><img src="https://apachetorrent.com/poster/2025/11/stranger_things_5a_temporada_2025_series_4k.webp" class="img-fluid" title="Stranger Things - 5ª Temporada Torrent Download Dublada / Dual Áudio" alt="Stranger Things - 5ª Temporada Torrent Download Dublada / Dual Áudio" loading="lazy"></a>
+<h3 class="h6 text-center"><a href="https://apachetorrent.com/stranger-things-5a-temporada-baixar-torrent/" title="Stranger Things - 5ª Temporada Torrent">Stranger Things - 5ª Temporada Torrent Dublada / Dual Áudio <br>(Série de 2025)</a></h3>
+</div></div>	
+	<div id="disqus_thread"><iframe id="dsq-app2474" name="dsq-app2474" allowtransparency="true" frameborder="0" scrolling="no" tabindex="0" title="Disqus" allow="autoplay 'src' https://www.youtube.com https://youtube.com https://m.youtube.com https://youtu.be https://www.youtube-nocookie.com" width="100%" src="https://disqus.com/embed/comments/?base=default&amp;f=apache-2&amp;t_u=https%3A%2F%2Fapachetorrent.com%2Fmexico-1986-baixar-torrent%2F&amp;t_d=M%C3%A9xico%201986%20Torrent%20Dublado%20%2F%20Dual%20%C3%81udio%20%20(2026)%20-%20Download&amp;t_t=M%C3%A9xico%201986%20Torrent%20Dublado%20%2F%20Dual%20%C3%81udio%20%20(2026)%20-%20Download&amp;s_o=default#version=44100eacbbb9d02d068e8b1f92951cf2" style="width: 1px !important; min-width: 100% !important; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: initial !important; overflow: hidden !important; height: 0px !important;" horizontalscrolling="no" verticalscrolling="no"></iframe></div>
+<script>
+    /**
+    *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
+    *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
+    /*
+    var disqus_config = function () {
+    this.page.url = PAGE_URL;  // Replace PAGE_URL with your page's canonical URL variable
+    this.page.identifier = PAGE_IDENTIFIER; // Replace PAGE_IDENTIFIER with your page's unique identifier variable
+    };
+    */
+    (function() { // DON'T EDIT BELOW THIS LINE
+    var d = document, s = d.createElement('script');
+    s.src = 'https://apache-2.disqus.com/embed.js';
+    s.setAttribute('data-timestamp', +new Date());
+    (d.head || d.body).appendChild(s);
+    })();
+</script>
+<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+
+</div>		<div class="container text-center">
+	<p>México 1986 Download 1080p Dublado / Dual Áudio Torrent Filme lançado em 2026 | México 86 MKV | Apache Torrent | <a href="https://apachetorrent.com/sitemap.xml" title="Apache Torrent">Apache Torrent</a></p>
+</div>	
+
+
+	
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+<script type="text/javascript" src="//sableviolet.com/40/e6/d2/40e6d26bd6fe584fc6d5f107071724f8.js"></script>
+<script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;961d0108cd144156ac34d7c89f12cd2e&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+<iframe style="display: none;"></iframe></body>

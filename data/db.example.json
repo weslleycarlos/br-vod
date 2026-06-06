@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "tmdbApiKey": "",
+    "tmdbLanguage": "pt-BR",
+    "autoScrapeInterval": 0
+  },
+  "sources": [
+    {
+      "id": "apache-torrent",
+      "name": "Apache Torrent",
+      "baseUrl": "https://apachetorrent.com",
+      "type": "movie",
+      "listUrl": "https://apachetorrent.com/filmes/pagina/{page}/",
+      "startPage": 1,
+      "endPage": 1,
+      "selectors": {
+        "item": ".capaname",
+        "title": "h2.h6 a",
+        "link": "h2.h6 a"
+      },
+      "detailSelectors": {
+        "streamUrl": "a[href^=\"magnet:\"]",
+        "streamUrlAttr": "href"
+      },
+      "enabled": false
+    }
+  ],
+  "items": [],
+  "logs": []
+}

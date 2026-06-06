@@ -1,0 +1,73 @@
+{
+  "id": "br.vod.addon",
+  "version": "1.0.0",
+  "name": "BR VOD Addon",
+  "description": "Addon personalizado para fontes de filmes e séries brasileiras",
+  "logo": "https://via.placeholder.com/256x256/0066cc/ffffff?text=BR+VOD",
+  "background": "https://via.placeholder.com/1280x720/0066cc/ffffff?text=BR+VOD",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "brvod:",
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "brvod-movies",
+      "name": "Filmes BR VOD",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Ação",
+            "Comédia",
+            "Drama",
+            "Terror",
+            "Ficção Científica",
+            "Romance",
+            "Animação",
+            "Documentário"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "brvod-series",
+      "name": "Séries BR VOD",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Ação",
+            "Comédia",
+            "Drama",
+            "Terror",
+            "Ficção Científica",
+            "Romance",
+            "Animação",
+            "Documentário"
+          ]
+        }
+      ]
+    }
+  ]
+}

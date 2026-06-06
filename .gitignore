@@ -1,0 +1,33 @@
+# Dependências
+node_modules/
+
+# Banco de dados local (contém a chave de API do TMDB e o catálogo raspado — NÃO versionar)
+data/db.json
+
+# Logs gerados em tempo de execução
+*.log
+server_out.log
+server_err.log
+
+# Arquivos de teste / rascunho
+scratch_*.js
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Cache de torrents / downloads do WebTorrent
+*.torrent
+/tmp/
+
+# Arquivos do sistema operacional
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*~

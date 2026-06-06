@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BR VOD - Painel Administrativo Stremio Addon</title>
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Barra Lateral -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-icon">
+          <i class="fa-solid fa-circle-play"></i>
+        </div>
+        <div class="brand-name">
+          <h1>BR VOD</h1>
+          <span>Stremio Addon</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#overview" class="nav-item active" data-tab="overview">
+          <i class="fa-solid fa-chart-pie"></i> Painel Geral
+        </a>
+        <a href="#sources" class="nav-item" data-tab="sources">
+          <i class="fa-solid fa-server"></i> Fontes de Raspagem
+        </a>
+        <a href="#items" class="nav-item" data-tab="items">
+          <i class="fa-solid fa-clapperboard"></i> Catálogo
+        </a>
+        <a href="#console" class="nav-item" data-tab="console">
+          <i class="fa-solid fa-terminal"></i> Console do Scraper
+        </a>
+        <a href="#settings" class="nav-item" data-tab="settings">
+          <i class="fa-solid fa-sliders"></i> Configurações
+        </a>
+        <a href="#install" class="nav-item" data-tab="install">
+          <i class="fa-solid fa-circle-down"></i> Instalar Addon
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator">
+          <span class="dot active"></span>
+          <span class="status-text">Servidor Online</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Área de Conteúdo Principal -->
+    <main class="main-content">
+      <header class="top-header">
+        <div class="header-title">
+          <h2 id="page-title">Painel Geral</h2>
+        </div>
+        <div class="header-actions">
+          <button id="btn-quick-scrape" class="btn btn-primary">
+            <i class="fa-solid fa-rotate"></i> Raspar Fontes
+          </button>
+        </div>
+      </header>
+
+      <div class="content-wrapper">
+        <!-- ==========================================
+             ABA: VISÃO GERAL
+             ========================================== -->
+        <section id="tab-overview" class="tab-content active">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon movies">
+                <i class="fa-solid fa-film"></i>
+              </div>
+              <div class="stat-details">
+                <h3>Filmes</h3>
+                <span id="stat-movies-count" class="stat-value">0</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon series">
+                <i class="fa-solid fa-tv"></i>
+              </div>
+              <div class="stat-details">
+                <h3>Séries</h3>
+                <span id="stat-series-count" class="stat-value">0</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon episodes">
+                <i class="fa-solid fa-circle-play"></i>
+              </div>
+              <div class="stat-details">
+                <h3>Episódios</h3>
+                <span id="stat-episodes-count" class="stat-value">0</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon sources">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <div class="stat-details">
+                <h3>Fontes Ativas</h3>
+                <span id="stat-sources-count" class="stat-value">0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <!-- Status de Configuração -->
+            <div class="dashboard-card status-card">
+              <div class="card-header">
+                <h3><i class="fa-solid fa-circle-check"></i> Status do Sistema</h3>
+              </div>
+              <div class="card-body">
+                <ul class="status-list">
+                  <li>
+                    <span class="label">Conexão TMDB:</span>
+                    <span id="status-tmdb" class="badge badge-warning">A verificar</span>
+                  </li>
+                  <li>
+                    <span class="label">Processo de Raspagem:</span>
+                    <span id="status-scraper" class="badge badge-secondary">Ocioso</span>
+                  </li>
+                  <li>
+                    <span class="label">Porta do Servidor:</span>
+                    <span class="badge badge-primary">7000</span>
+                  </li>
+                  <li>
+                    <span class="label">Banco de Dados:</span>
+                    <span class="badge badge-success">OK (JSON)</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Guia Rápida -->
+            <div class="dashboard-card guide-card">
+              <div class="card-header">
+                <h3><i class="fa-solid fa-compass"></i> Guia Rápido de Uso</h3>
+              </div>
+              <div class="card-body">
+                <div class="steps-container">
+                  <div class="step-item">
+                    <span class="step-num">1</span>
+                    <div class="step-desc">
+                      <h4>Insira a chave do TMDB</h4>
+                      <p>Vá na aba <b>Configurações</b> para cadastrar a chave API gratuita do TMDB.</p>
+                    </div>
+                  </div>
+                  <div class="step-item">
+                    <span class="step-num">2</span>
+                    <div class="step-desc">
+                      <h4>Configure suas fontes</h4>
+                      <p>Ative a fonte padrão ou adicione novos sites de filmes/séries para raspar.</p>
+                    </div>
+                  </div>
+                  <div class="step-item">
+                    <span class="step-num">3</span>
+                    <div class="step-desc">
+                      <h4>Inicie a Raspagem</h4>
+                      <p>Clique em <b>Raspar Fontes</b> para coletar os links de streaming.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             ABA: FONTES DE RASPAGEM
+             ========================================== -->
+        <section id="tab-sources" class="tab-content">
+          <div class="section-actions">
+            <button id="btn-add-source" class="btn btn-primary">
+              <i class="fa-solid fa-plus"></i> Adicionar Nova Fonte
+            </button>
+          </div>
+          <div id="sources-list" class="sources-grid">
+            <!-- Inserido dinamicamente via JS -->
+          </div>
+        </section>
+
+        <!-- ==========================================
+             ABA: CATÁLOGO
+             ========================================== -->
+        <section id="tab-items" class="tab-content">
+          <!-- Abas para separar Filmes, Séries, Todos e Não Associados -->
+          <div class="catalog-tabs">
+            <button class="catalog-tab-btn active" data-filter-type="all">Todos</button>
+            <button class="catalog-tab-btn" data-filter-type="movie"><i class="fa-solid fa-film"></i> Filmes</button>
+            <button class="catalog-tab-btn" data-filter-type="series"><i class="fa-solid fa-tv"></i> Séries</button>
+            <button class="catalog-tab-btn" data-filter-type="unmatched"><i class="fa-solid fa-triangle-exclamation"></i> Não Associados</button>
+          </div>
+
+          <!-- Filtros Avançados -->
+          <div class="catalog-filters-grid">
+            <div class="search-input-wrapper">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="items-search" placeholder="Buscar no catálogo local por título...">
+            </div>
+            
+            <div class="filter-group">
+              <select id="filter-resolution">
+                <option value="all">Todas as Resoluções</option>
+                <option value="4K">4K</option>
+                <option value="1080p">1080p</option>
+                <option value="720p">720p</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <select id="filter-quality">
+                <option value="all">Todas as Qualidades</option>
+                <option value="BluRay">BluRay</option>
+                <option value="WEB-DL">WEB-DL</option>
+                <option value="HDTV">HDTV</option>
+                <option value="CAM/TS">Cinema (CAM/TS)</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <select id="filter-audio">
+                <option value="all">Todos os Áudios</option>
+                <option value="Dual Áudio">Dual Áudio</option>
+                <option value="Dublado">Dublado</option>
+                <option value="Legendado">Legendado</option>
+                <option value="Nacional">Nacional</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <select id="filter-year">
+                <option value="all">Todos os Anos</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="items-list" class="items-grid">
+            <!-- Inserido dinamicamente via JS -->
+          </div>
+
+          <!-- Paginação -->
+          <div class="pagination-wrapper">
+            <button id="btn-prev-page" class="btn btn-secondary" disabled>
+              <i class="fa-solid fa-angle-left"></i> Anterior
+            </button>
+            <span id="pagination-info" class="pagination-info">Página 1 de 1</span>
+            <button id="btn-next-page" class="btn btn-secondary" disabled>
+              Próximo <i class="fa-solid fa-angle-right"></i>
+            </button>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             ABA: CONSOLE DO SCRAPER
+             ========================================== -->
+        <section id="tab-console" class="tab-content">
+          <div class="console-actions">
+            <div class="scraper-status-indicator">
+              <span>Status:</span>
+              <strong id="console-scraper-status" class="status-idle">Ocioso</strong>
+            </div>
+            <div class="buttons">
+              <button id="btn-start-scrape" class="btn btn-success">
+                <i class="fa-solid fa-play"></i> Iniciar Raspagem
+              </button>
+              <button id="btn-clear-logs" class="btn btn-outline">
+                <i class="fa-solid fa-trash-can"></i> Limpar Tela
+              </button>
+            </div>
+          </div>
+          <div class="console-container">
+            <div class="console-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="console-title">Log do Scraper</span>
+            </div>
+            <div id="console-logs" class="console-body">
+              <!-- Logs do sistema serão injetados aqui -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             ABA: CONFIGURAÇÕES
+             ========================================== -->
+        <section id="tab-settings" class="tab-content">
+          <div class="settings-card">
+            <form id="settings-form">
+              <div class="form-group">
+                <label for="setting-tmdb-key">Chave de API do TMDB (v3)</label>
+                <div class="input-with-action">
+                  <input type="password" id="setting-tmdb-key" placeholder="Insira sua chave de API TMDB" required>
+                  <button type="button" id="btn-test-tmdb" class="btn btn-secondary">Testar</button>
+                </div>
+                <small class="help-text">Você pode obter uma chave de API gratuita registrando-se no site <a href="https://www.themoviedb.org/" target="_blank">TheMovieDB</a>.</small>
+              </div>
+
+              <div class="form-group">
+                <label for="setting-tmdb-lang">Idioma dos Metadados</label>
+                <select id="setting-tmdb-lang">
+                  <option value="pt-BR">Português (Brasil)</option>
+                  <option value="en-US">Inglês (Estados Unidos)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="setting-auto-scrape">Intervalo de Raspagem Automática (Horas)</label>
+                <select id="setting-auto-scrape">
+                  <option value="0">Desativado (Manual)</option>
+                  <option value="6">A cada 6 horas</option>
+                  <option value="12">A cada 12 horas</option>
+                  <option value="24">A cada 24 horas (Diário)</option>
+                </select>
+                <small class="help-text">Atualiza a biblioteca em segundo plano buscando novos conteúdos nas fontes habilitadas.</small>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Salvar Configurações</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             ABA: INSTALAÇÃO DO ADDON
+             ========================================== -->
+        <section id="tab-install" class="tab-content">
+          <div class="install-card">
+            <div class="icon-header">
+              <i class="fa-solid fa-circle-down"></i>
+            </div>
+            <h2>Instalar no seu Stremio</h2>
+            <p>O seu addon está pronto para ser integrado ao Stremio. Copie a URL do manifesto abaixo e cole no campo de pesquisa de Addons do Stremio.</p>
+            
+            <div class="addon-url-box">
+              <input type="text" id="addon-manifest-url" readonly value="http://localhost:7000/manifest.json">
+              <button id="btn-copy-url" class="btn btn-primary"><i class="fa-solid fa-copy"></i> Copiar</button>
+            </div>
+
+            <div class="stremio-direct-install">
+              <p>Ou clique no botão abaixo para tentar abrir diretamente no seu aplicativo Stremio instalado:</p>
+              <a href="stremio://localhost:7000/manifest.json" id="btn-direct-stremio" class="btn btn-success btn-lg">
+                <i class="fa-solid fa-puzzle-piece"></i> Instalar Addon no Stremio
+              </a>
+            </div>
+
+            <div class="instructions-steps">
+              <h3>Como instalar passo-a-passo:</h3>
+              <ol>
+                <li>Abra o <b>Stremio</b> (Desktop, Mobile ou Web).</li>
+                <li>Acesse o menu lateral e clique em <b>Addons</b> (Extensões).</li>
+                <li>Na barra de pesquisa no topo, cole o link copiado acima e clique em <b>Instalar</b>.</li>
+                <li>Confirme a instalação na janela pop-up do Stremio. Prontinho!</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==========================================
+       MODAL: ADICIONAR / EDITAR FONTE
+       ========================================== -->
+  <div id="modal-source" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-source-title">Adicionar Nova Fonte</h3>
+        <span class="close-modal">&times;</span>
+      </div>
+      <form id="source-form">
+        <input type="hidden" id="source-action" value="create">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="src-id">ID Único (Ex: site-filmes)</label>
+            <input type="text" id="src-id" placeholder="site-exemplo" required>
+          </div>
+          <div class="form-group">
+            <label for="src-name">Nome Amigável (Ex: Mega Filmes)</label>
+            <input type="text" id="src-name" placeholder="Mega Filmes" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="src-base-url">URL Base do Site</label>
+            <input type="url" id="src-base-url" placeholder="https://megafilmes.org" required>
+          </div>
+          <div class="form-group">
+            <label for="src-type">Tipo de Conteúdo</label>
+            <select id="src-type">
+              <option value="movie">Filmes</option>
+              <option value="series">Séries</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="src-list-url">URL de Listagem (Use {page} como placeholder)</label>
+          <input type="text" id="src-list-url" placeholder="https://megafilmes.org/filmes/page/{page}" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="src-start-page">Página Inicial</label>
+            <input type="number" id="src-start-page" value="1" min="1" required>
+          </div>
+          <div class="form-group">
+            <label for="src-end-page">Página Final</label>
+            <input type="number" id="src-end-page" value="1" min="1" required>
+          </div>
+        </div>
+
+        <h4>Seletores CSS (Página de Listagem)</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sel-item">Card/Item do Filme</label>
+            <input type="text" id="sel-item" placeholder="article.card-movie" required>
+          </div>
+          <div class="form-group">
+            <label for="sel-title">Título (dentro do item)</label>
+            <input type="text" id="sel-title" placeholder="h2.entry-title" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sel-link">Link (dentro do item)</label>
+            <input type="text" id="sel-link" placeholder="a.movie-link" required>
+          </div>
+          <div class="form-group">
+            <label for="sel-year">Ano (dentro do item, opcional)</label>
+            <input type="text" id="sel-year" placeholder="span.year">
+          </div>
+        </div>
+
+        <h4>Seletores CSS (Página de Detalhes)</h4>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sel-stream">URL de Stream (Iframe / Vídeo / Torrent)</label>
+            <input type="text" id="sel-stream" placeholder="iframe.player-embed" required>
+          </div>
+          <div class="form-group">
+            <label for="sel-stream-attr">Atributo a Capturar</label>
+            <input type="text" id="sel-stream-attr" placeholder="src" value="src" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="sel-stream-regex">Regex de Extração (Opcional - Ex: URL dentro do iframe)</label>
+          <input type="text" id="sel-stream-regex" placeholder="Ex: (https:\/\/.*\.mp4)">
+          <small class="help-text">Usa Expressão Regular para extrair uma sub-string do atributo capturado. O primeiro grupo de captura () será mantido.</small>
+        </div>
+
+        <div class="form-group-checkbox">
+          <input type="checkbox" id="src-enabled" checked>
+          <label for="src-enabled">Habilitar Fonte</label>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline close-modal">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Salvar Fonte</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL: RE-ASSOCIAÇÃO TMDB MANUAL
+       ========================================== -->
+  <div id="modal-rematch" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Re-associar com TMDB</h3>
+        <span class="close-modal">&times;</span>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="rematch-item-id">
+        <input type="hidden" id="rematch-item-type">
+        <p>Item Selecionado: <strong id="rematch-item-title-raw">---</strong></p>
+        
+        <div class="search-input-wrapper">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="tmdb-search-input" placeholder="Pesquisar título oficial no TMDB...">
+          <button id="btn-search-tmdb-manual" class="btn btn-secondary">Buscar</button>
+        </div>
+
+        <div id="tmdb-search-results" class="tmdb-results-list">
+          <!-- Resultados da pesquisa do TMDB injetados aqui -->
+          <div class="placeholder-text">Digite e busque para ver os resultados do TMDB...</div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline close-modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL: DETALHES DO FILME / SÉRIE
+       ========================================== -->
+  <div id="modal-details" class="modal">
+    <div class="modal-content details-modal-content">
+      <div class="modal-backdrop-bg" id="detail-backdrop"></div>
+      <div class="modal-header details-modal-header">
+        <h3>Detalhes do Conteúdo</h3>
+        <span class="close-modal">&times;</span>
+      </div>
+      <div class="modal-body details-modal-body">
+        <div class="details-layout">
+          <div class="details-poster-col">
+            <img id="detail-poster" src="" alt="Poster">
+          </div>
+          <div class="details-info-col">
+            <h2 id="detail-title">Nome do Filme</h2>
+            <h4 id="detail-original-title">Original Title</h4>
+            
+            <div class="details-meta-row">
+              <span id="detail-year" class="badge badge-secondary">2026</span>
+              <span id="detail-runtime" class="badge badge-primary">120 min</span>
+              <span id="detail-type" class="badge badge-warning">Filme</span>
+              <span id="detail-tmdb-id" class="badge badge-primary">TMDB ID: 123</span>
+            </div>
+
+            <div class="details-genres" id="detail-genres">
+              <!-- Gêneros serão injetados aqui -->
+            </div>
+
+            <div class="details-description">
+              <h5>Sinopse</h5>
+              <p id="detail-overview">Descrição da sinopse...</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="details-streams-section">
+          <h3><i class="fa-solid fa-circle-play"></i> Fontes e Links de Streaming</h3>
+          <div class="streams-table-wrapper">
+            <table class="streams-table">
+              <thead>
+                <tr>
+                  <th>Fonte</th>
+                  <th>Qualidade</th>
+                  <th>Resolução</th>
+                  <th>Áudio</th>
+                  <th>Tipo</th>
+                  <th>Saúde (Seeders)</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+              <tbody id="detail-streams-list">
+                <!-- Lista de streams será injetada aqui -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL: PLAYER DE VÍDEO INTEGRADO
+       ========================================== -->
+  <div id="modal-player" class="modal">
+    <div class="modal-content player-modal-content">
+      <div class="modal-header">
+        <h3 id="player-title">Reproduzir Vídeo</h3>
+        <span class="close-modal close-player">&times;</span>
+      </div>
+      <div class="modal-body player-modal-body">
+        <div class="player-container">
+          <video id="player" playsinline controls crossorigin="anonymous"></video>
+        </div>
+        <div id="player-subs-status" class="player-subs-status">
+          <i class="fa-solid fa-closed-captioning"></i> <span id="player-subs-text">Buscando legendas...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
